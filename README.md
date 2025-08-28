@@ -28,4 +28,4 @@ This project is configured for deployment on Netlify with the following settings
 
 - Build command: `npm run build`
 - Publish directory: `dist`
-- Node version: 18
+
